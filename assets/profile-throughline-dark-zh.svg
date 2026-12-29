@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-labelledby="tl-title tl-desc" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<!--
+  provenance
+  audience: A hiring manager or technical peer reading the profile for the first time. Knows enterprise IT and security terms; does not know Ted's history or projects.
+  reader question: How does the earlier work connect to what Ted builds with AI agents in 2026?
+  as of: 2026-12-29
+  source material: the author's own essays, project hub text and work record; one row per node and edge in deliverables/diagrams/README.md
+  regenerate: python3 tools/diagram/throughline.py deliverables/diagrams/throughline.spec.json deliverables/diagrams
+  geometry: checked by tools/diagram/check_geometry.py with a known-bad control
+  this view makes no completeness claim; projects without a stated origin are listed as cuts
+-->
+<title id="tl-title">以前做的事，和 2026 年用 AI Agent 做的東西有什麼關係？</title>
+<desc id="tl-desc">LPMud 遊戲伺服器，大學時期 → 心跳 → 長時間跑的 Agent; 維運公司的系統 → 用管公司的方式 → 在 ERP 上營運 Agent; 維運公司的系統 → AI 治理 → Control AI Chat; 維運公司的系統 → 機器管控 → AI-Intune; 維運公司的系統 → 資安檢查 → ai-security-scanner</desc>
+<text data-kind="header" x="20" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.2" fill="#A6B8CE">方法從哪裡來</text>
+<text data-kind="header" x="760" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.2" fill="#A6B8CE">2026 年用在哪裡</text>
+<rect data-kind="group" data-id="G" x="20" y="162" width="408" height="336" rx="14" fill="none" stroke="#3D5573" stroke-width="1.2" stroke-dasharray="5 5.2222" stroke-dashoffset="3.62"/>
+<text data-kind="group-title" x="38" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1" fill="#A6B8CE">維運公司的系統</text>
+<path data-kind="edge" data-id="E1" data-from="S1" data-to="T1" data-x1="384" data-x2="760" data-y="100" d="M384 100H749" fill="none" stroke="#58A6FF" stroke-width="1.6"/>
+<path data-kind="arrow" data-id="E1" d="M760 100l-11 -5v10z" fill="#58A6FF"/>
+<text data-kind="edge-label" data-id="E1" x="566.5" y="93" text-anchor="middle" font-size="13" fill="#E6EDF3">心跳</text>
+<path data-kind="edge" data-id="E2" data-from="G" data-to="T2" data-x1="428" data-x2="760" data-y="192" d="M428 192H749" fill="none" stroke="#58A6FF" stroke-width="1.6"/>
+<path data-kind="arrow" data-id="E2" d="M760 192l-11 -5v10z" fill="#58A6FF"/>
+<text data-kind="edge-label" data-id="E2" x="588.5" y="185" text-anchor="middle" font-size="13" fill="#E6EDF3">用管公司的方式</text>
+<path data-kind="edge" data-id="E3" data-from="G" data-to="T3" data-x1="428" data-x2="760" data-y="284" d="M428 284H749" fill="none" stroke="#58A6FF" stroke-width="1.6"/>
+<path data-kind="arrow" data-id="E3" d="M760 284l-11 -5v10z" fill="#58A6FF"/>
+<text data-kind="edge-label" data-id="E3" x="588.5" y="277" text-anchor="middle" font-size="13" fill="#E6EDF3">AI 治理</text>
+<path data-kind="edge" data-id="E4" data-from="G" data-to="T4" data-x1="428" data-x2="760" data-y="376" d="M428 376H749" fill="none" stroke="#58A6FF" stroke-width="1.6"/>
+<path data-kind="arrow" data-id="E4" d="M760 376l-11 -5v10z" fill="#58A6FF"/>
+<text data-kind="edge-label" data-id="E4" x="588.5" y="369" text-anchor="middle" font-size="13" fill="#E6EDF3">機器管控</text>
+<path data-kind="edge" data-id="E5" data-from="G" data-to="T5" data-x1="428" data-x2="760" data-y="468" d="M428 468H749" fill="none" stroke="#58A6FF" stroke-width="1.6"/>
+<path data-kind="arrow" data-id="E5" d="M760 468l-11 -5v10z" fill="#58A6FF"/>
+<text data-kind="edge-label" data-id="E5" x="588.5" y="461" text-anchor="middle" font-size="13" fill="#E6EDF3">資安檢查</text>
+<rect data-kind="node" data-id="S1" x="64" y="68" width="320" height="64" rx="10" fill="#0D1B2E" stroke="#3D5573" stroke-width="1.2"/>
+<text data-kind="node-name" data-id="S1" x="82" y="94" font-size="15" font-weight="600" fill="#E6EDF3">LPMud 遊戲伺服器，大學時期</text>
+<text data-kind="node-role" data-id="S1" x="82" y="115" font-size="12.5" fill="#A6B8CE">巫師，後來管理主機</text>
+<rect data-kind="node" data-id="M1" x="64" y="206" width="320" height="64" rx="10" fill="#0D1B2E" stroke="#3D5573" stroke-width="1.2"/>
+<text data-kind="node-name" data-id="M1" x="82" y="232" font-size="15" font-weight="600" fill="#E6EDF3">製造業系統，2010 至 2019</text>
+<text data-kind="node-role" data-id="M1" x="82" y="253" font-size="12.5" fill="#A6B8CE">濕紙巾製造商的 ERP、MES、CRM、BI</text>
+<rect data-kind="node" data-id="M2" x="64" y="298" width="320" height="64" rx="10" fill="#0D1B2E" stroke="#3D5573" stroke-width="1.2"/>
+<text data-kind="node-name" data-id="M2" x="82" y="324" font-size="15" font-weight="600" fill="#E6EDF3">資安維運，2021 至今</text>
+<text data-kind="node-role" data-id="M2" x="82" y="345" font-size="12.5" fill="#A6B8CE">石化製造商的 SIEM、SOC、EDR</text>
+<rect data-kind="node" data-id="M3" x="64" y="390" width="320" height="64" rx="10" fill="#0D1B2E" stroke="#3D5573" stroke-width="1.2"/>
+<text data-kind="node-name" data-id="M3" x="82" y="416" font-size="15" font-weight="600" fill="#E6EDF3">身分與 Microsoft 365，2021 至今</text>
+<text data-kind="node-role" data-id="M3" x="82" y="437" font-size="12.5" fill="#A6B8CE">Entra ID、Intune、SharePoint Online、Teams</text>
+<rect data-kind="node" data-id="T1" x="760" y="68" width="340" height="64" rx="10" fill="#0D1B2E" stroke="#3D5573" stroke-width="1.2"/>
+<text data-kind="node-name" data-id="T1" x="778" y="94" font-size="15" font-weight="600" fill="#E6EDF3">長時間跑的 Agent</text>
+<text data-kind="node-role" data-id="T1" x="778" y="115" font-size="12.5" fill="#A6B8CE">有心跳，事情才會一直往前走</text>
+<rect data-kind="node" data-id="T2" x="760" y="160" width="340" height="64" rx="10" fill="#0D1B2E" stroke="#3D5573" stroke-width="1.2"/>
+<text data-kind="node-name" data-id="T2" x="778" y="186" font-size="15" font-weight="600" fill="#E6EDF3">在 ERP 上營運 Agent</text>
+<text data-kind="node-role" data-id="T2" x="778" y="207" font-size="12.5" fill="#A6B8CE">Agent 是員工，任務是工單</text>
+<rect data-kind="node" data-id="T3" x="760" y="252" width="340" height="64" rx="10" fill="#0D1B2E" stroke="#3D5573" stroke-width="1.2"/>
+<text data-kind="node-name" data-id="T3" x="778" y="278" font-size="15" font-weight="600" fill="#E6EDF3">Control AI Chat</text>
+<text data-kind="node-role" data-id="T3" x="778" y="299" font-size="12.5" fill="#A6B8CE">誰能用哪個模型、能花多少</text>
+<rect data-kind="node" data-id="T4" x="760" y="344" width="340" height="64" rx="10" fill="#0D1B2E" stroke="#3D5573" stroke-width="1.2"/>
+<text data-kind="node-name" data-id="T4" x="778" y="370" font-size="15" font-weight="600" fill="#E6EDF3">AI-Intune</text>
+<text data-kind="node-role" data-id="T4" x="778" y="391" font-size="12.5" fill="#A6B8CE">管跑 AI 開發助理的機器</text>
+<rect data-kind="node" data-id="T5" x="760" y="436" width="340" height="64" rx="10" fill="#0D1B2E" stroke="#3D5573" stroke-width="1.2"/>
+<text data-kind="node-name" data-id="T5" x="778" y="462" font-size="15" font-weight="600" fill="#E6EDF3">ai-security-scanner</text>
+<text data-kind="node-role" data-id="T5" x="778" y="483" font-size="12.5" fill="#A6B8CE">把掃描證據整理成一份報告</text>
+</svg>
