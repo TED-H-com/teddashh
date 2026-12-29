@@ -123,10 +123,10 @@ Six projects to read first, all built in 2026.
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile-throughline-stacked-en.svg">
+    <source media="(max-width: 1199px)" srcset="./assets/profile-throughline-stacked-en.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-throughline-dark-en.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/profile-throughline-light-en.svg">
-    <img src="./assets/profile-throughline-light-en.svg" width="100%" alt="Diagram: an LPMud game server leads to long-running agents. Running company systems leads to agents on an ERP, Control AI Chat, AI-Intune and ai-security-scanner.">
+    <img src="./assets/profile-throughline-light-en.svg" alt="Diagram: an LPMud game server leads to long-running agents. Running company systems leads to agents on an ERP, Control AI Chat, AI-Intune and ai-security-scanner.">
   </picture>
 </p>
 
