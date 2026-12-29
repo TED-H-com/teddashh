@@ -123,10 +123,10 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile-throughline-stacked-zh.svg">
+    <source media="(max-width: 1199px)" srcset="./assets/profile-throughline-stacked-zh.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-throughline-dark-zh.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/profile-throughline-light-zh.svg">
-    <img src="./assets/profile-throughline-light-zh.svg" width="100%" alt="圖：LPMud 遊戲伺服器連到長時間跑的 Agent。維運公司的系統連到在 ERP 上營運 Agent、Control AI Chat、AI-Intune 和 ai-security-scanner。">
+    <img src="./assets/profile-throughline-light-zh.svg" alt="圖：LPMud 遊戲伺服器連到長時間跑的 Agent。維運公司的系統連到在 ERP 上營運 Agent、Control AI Chat、AI-Intune 和 ai-security-scanner。">
   </picture>
 </p>
 
