@@ -6,211 +6,463 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-hero-mobile-dark.svg">
-    <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/profile-hero-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/profile-hero-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg">
-    <img src="./assets/profile-hero-light.svg" width="100%" alt="Ted Huang · 企業系統與 AI 應用">
+    <img src="./assets/profile-hero-light.svg" width="100%" alt="Ted Huang：把企業 IT 經驗用在 AI Agent 系統。">
   </picture>
 </p>
 
-# Ted Huang
+<p align="center">
+  <strong>企業 IT 維運者，現在打造真正能落地的 AI 系統。</strong><br>
+  多 AI 工作流 · Agent 治理 · 長期記憶
+</p>
 
-我在製造業負責跨廠資安，也獨立開發 AI 軟體。**代理程式說軟體已經更新了，怎麼確認下一批電腦也能放心更新？** 我希望管理員看得到當初核准的變更，也能拿另一台主機獨立查到的結果來比對。
+<p align="center">
+  <a href="https://ai-sister.com"><strong>前往 Ai-Sister Web ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://teddashh.github.io/?lang=zh-TW"><strong>全部 22 個專案介紹頁 →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://teddashh.github.io/experience/?lang=zh-TW"><strong>經歷 →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:ted@ted-h.com"><strong>Email ↗</strong></a>
+</p>
 
-2003 年，我架站賣樂器，自己拍商品照、設定付款方式。後來進入製造業，一張訂單從業務預測、生產排程、出貨到入帳，背後的資訊系統都成了我負責的範圍。
+<table width="100%">
+  <tr>
+    <td width="33%" align="center">
+      <strong>20 年</strong><br><sub>企業 IT</sub>
+    </td>
+    <td width="33%" align="center">
+      <strong>22 個專案</strong><br><sub>中英雙語介紹頁</sub>
+    </td>
+    <td width="33%" align="center">
+      <strong>4 套 AI</strong><br><sub>Claude · GPT · Gemini · Grok</sub>
+    </td>
+  </tr>
+</table>
 
-[職涯與代表案例](https://teddashh.github.io/experience/?lang=zh-TW) · [個人網站](https://www.ted-h.com/zh_TW) · [LinkedIn](https://www.linkedin.com/in/teddashh/) · [聯絡我](mailto:ted@ted-h.com)
+---
 
-## 從第一位專職資訊人員到組織發展與資訊技術主管
+## 代表作。
 
-2010 年加入 Diamond Wipes International 時，我一個人支援兩座工廠、約 100 位辦公室使用者。升任資訊督導後，我帶領四名同仁，服務範圍擴到三座廠、150 人。擔任資訊與系統經理期間，我主導跨廠 ERP 的技術架構。2017 年底接手組織發展與資訊技術工作後，我向業主提出資訊投資建議，建立董事會檢視的績效指標，也負責行銷團隊和三個品牌網站。
+先看這六個，都是 2026 年做的。
 
-**同一張訂單，換一座廠也能做嗎？** 重新導入 [Microsoft Dynamics NAV](https://teddashh.github.io/experience/?lang=zh-TW#nav) 時，我和具工業工程背景的專案經理一起梳理各廠的用料和製程。團隊依廠別建立物料清單與製程路線，支援批號暫停放行與召回追溯，也保留了 2007 年以來的總帳明細。我還擔任 [Salesforce 專案發起人](https://teddashh.github.io/experience/?lang=zh-TW#salesforce)，協調業務、客服、行銷、生產與品管五個部門。
+<table width="100%">
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/Control-AI-Chat/?lang=zh-TW">Control AI Chat</a></strong><br>
+      <sub>AI 治理</sub>
+    </td>
+    <td width="68%" valign="top">
+      給公司自己架的 AI 聊天系統。哪個群組能用哪個模型由管理者設定，每一則提問和回覆都要過規則檢查，每次請求先保留預算、跑完再結算。稽核紀錄每個租戶一條雜湊鏈，附驗證程式。線上有不用登入的 demo。<br><br>
+      <code>TypeScript</code> <code>Hono</code> <code>React</code> <code>SQLite</code> <code>Docker</code><br><br>
+      <a href="https://ted-h-com.github.io/Control-AI-Chat/?lang=zh-TW">專案介紹 →</a> · <a href="https://github.com/TED-H-com/Control-AI-Chat">原始碼 ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/AI-Intune/?lang=zh-TW">AI-Intune</a></strong><br>
+      <sub>機器管控</sub>
+    </td>
+    <td width="68%" valign="top">
+      管跑 AI 開發助理的那些機器：一個 Hub，每台機器裝一個 Agent。變更先推 Canary 再推 Stable。機器自己回報成功不算，要另一台主機上的查核程式確認過，這次變更才算完成。Linux 已部署，macOS 和 Windows 的 Agent 每個 pull request 都在 CI 上裝起來驗，實機還沒驗收。<br><br>
+      <code>Go</code> <code>SQLite</code> <code>Docker</code> <code>Linux</code><br><br>
+      <a href="https://ted-h-com.github.io/AI-Intune/?lang=zh-TW">專案介紹 →</a> · <a href="https://github.com/TED-H-com/AI-Intune">原始碼 ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/ai-security-scanner/?lang=zh-TW">ai-security-scanner</a></strong><br>
+      <sub>資安檢查</sub>
+    </td>
+    <td width="68%" valign="top">
+      桌面的資安檢查工具。25 種開源掃描工具在容器裡跑，容器用摘要值固定版本，結果合成一份報告。查了什麼和查到什麼分開記，空白的報告就不會被當成全部查過。要掃外部系統，得先有一份寫明目標、會到期的授權。<br><br>
+      <code>Rust</code> <code>Tauri</code> <code>React</code><br><br>
+      <a href="https://ted-h-com.github.io/ai-security-scanner/?lang=zh-TW">專案介紹 →</a> · <a href="https://github.com/TED-H-com/ai-security-scanner">原始碼 ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/multi-ai-chat-desktop/?lang=zh-TW">Multi-AI Chat Desktop</a></strong><br>
+      <sub>多 AI 工作流程</sub>
+    </td>
+    <td width="68%" valign="top">
+      把 ChatGPT、Claude、Gemini、Grok 四個已登入的服務放進同一個桌面工作區，不用 API 金鑰。到 2026 年 12 月有 170 多顆星、38 個 fork，外部貢獻者的 pull request 合併了 28 個。功能凍結在 v1.9.11，之後只維護相容性。<br><br>
+      <code>Tauri 2</code> <code>React</code> <code>TypeScript</code> <code>Rust</code><br><br>
+      <a href="https://ted-h-com.github.io/multi-ai-chat-desktop/?lang=zh-TW">專案介紹 →</a> · <a href="https://github.com/TED-H-com/multi-ai-chat-desktop">原始碼 ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/AI-Sister/">AI-Sister</a></strong><br>
+      <sub>本機記憶</sub>
+    </td>
+    <td width="68%" valign="top">
+      桌面記憶夥伴。畫面上的文字記在自己的電腦裡，搜尋也在本機做，回答的每一句都附來源，只要有一句引用了沒取回的來源，整個回答作廢。現在是 alpha，有 Windows 和 Ubuntu X11 版。<br><br>
+      <code>Rust</code> <code>Tauri</code> <code>React</code><br><br>
+      <a href="https://ted-h-com.github.io/AI-Sister/">專案介紹 →</a> · <a href="https://github.com/TED-H-com/AI-Sister">原始碼 ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://freetwai.com/">Freedom Platform</a></strong><br>
+      <sub>社群平台</sub>
+    </td>
+    <td width="68%" valign="top">
+      自由工坊（FreeTWAI）社群網站背後的平台，有會員註冊、公會和技能書、小隊。會員自己的 Agent 也能進來，預設什麼都不能做，列在允許清單上的才行。我是主要作者，也負責維護。到 2026 年 12 月，960 多個已合併的 pull request 裡大約一半是我寫的，別人寫的我審過 110 個，其餘出自十位左右的成員。<br><br>
+      <code>TypeScript</code> <code>Hono</code> <code>PostgreSQL</code> <code>React</code><br><br>
+      <a href="https://freetwai.com/">線上網站 ↗</a> · <a href="https://github.com/FreeTWAI/freedom-platform">原始碼 ↗</a>
+    </td>
+  </tr>
+</table>
 
-**到了董事會，該看哪些數字？** 我參與開發的 [EUMS](https://teddashh.github.io/experience/?lang=zh-TW#eums) 把 100 多台機器的資料寫入 SQL Server，自動產生設備綜合效率日報。另一項工作是主導六個部門導入 [Domo](https://teddashh.github.io/experience/?lang=zh-TW#domo)。我們從 500 多項候選指標選出不到 100 項，依使用情境製作共 100 多份儀表板與指標卡，讓經營團隊能對照良率、交期與毛利。這些報表也用在企業盡職調查。
+---
 
-[新廠建置](https://teddashh.github.io/experience/?lang=zh-TW#plant) · [倉儲條碼](https://teddashh.github.io/experience/?lang=zh-TW#warehouse) · [企業郵件移轉](https://teddashh.github.io/experience/?lang=zh-TW#collaboration)
+## 方法從哪裡來。
 
-## 從中小企業顧問到跨廠資安
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/profile-throughline-stacked-zh.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-throughline-dark-zh.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-throughline-light-zh.svg">
+    <img src="./assets/profile-throughline-light-zh.svg" width="100%" alt="圖：LPMud 遊戲伺服器連到長時間跑的 Agent。維運公司的系統連到在 ERP 上營運 Agent、Control AI Chat、AI-Intune 和 ai-security-scanner。">
+  </picture>
+</p>
 
-我共同創辦 [OHANATMR](https://teddashh.github.io/experience/?lang=zh-TW#ohana)，協助中小企業導入 ERP、CRM，規劃雲端移轉與資安。2021 年回到製造業後，我撰寫資安差距分析，參與導入 [SIEM](https://teddashh.github.io/experience/?lang=zh-TW#enterprise-it)，上線後核對預期收到的日誌是否真的進了系統。團隊導入 Microsoft Intune 後，我也逐項比對應納管名單和實際註冊紀錄。
+每一條箭頭，都從以前做的事指向 2026 年用到同一套做法的地方。最後三點圖上沒有畫。
 
-我現任資安副理，負責跨廠事件研判、Microsoft Entra ID 應用程式授權審查，也為各廠比較 [Microsoft 365 協作方案](https://teddashh.github.io/experience/?lang=zh-TW#cross-plant)。核准一項授權前，得知道程式可以讀取或修改哪些資料。這也是我自己開發 AI 工具時，想讓使用者看清楚的事。
+* 大學時我在 LPMud 當巫師，後來管主機。那個世界靠 heart_beat 一直跑，權限在 runtime 驗證，長時間跑的 Agent 要顧的也是這兩件事。
+* 工廠的紀錄只認 ERP 這一套。Agent 我也放上 ERP 管，Agent 是員工，任務是工單。
+* 公司裡誰能進哪個系統要管，Control AI Chat 管的是誰能用哪個模型、能花多少。
+* 公司的電腦用 Intune 管，跑 AI 開發助理的機器我寫了 AI-Intune 來管。
+* 資安維運每天要看好幾套工具的結果，ai-security-scanner 把 25 種掃描工具的結果收成一份報告。
+* 端點偵測與回應從只發警示改成主動處置，網頁應用程式防火牆從偵測改成阻擋。Agent 的規則也一樣，必須控制的用 hook 做成 enforced。
+* 2018 年遭勒索軟體攻擊，靠異地備份在大約 48 小時內把 ERP 還原。Agent 每個任務結束都寫交接紀錄，記憶放在本機的 SQLite 和 Git，事件紀錄可以重播。
+* 2010 年的碩士專題，我設計了程式答不出來時把問題轉給真人的機制。Agent 也留著人工核准這一關，工作可以自己跑，下一步怎麼走要人看過紀錄再決定。
 
-## 三件獨立開發的作品
+---
 
-- **[Control AI Chat](https://teddashh.github.io/cases/Control-AI-Chat/?lang=zh-TW)** · 模型才回答一半，使用者就關掉瀏覽器，這筆費用怎麼算？我用 TypeScript 開發的服務會先檢查提問、預留費用，再把通過檢查的文字送給模型供應商。即使瀏覽器斷線，系統仍會記錄最後的費用。
-- **[AI-Intune](https://teddashh.github.io/cases/AI-Intune/?lang=zh-TW)** · 安裝程式跑完了，電腦卻可能還在用舊設定。我用 Go 開發管理服務，逐台比對指派與回報的設定。部署軟體時，另由一台主機獨立驗證，讓管理員據此決定是否擴大部署。
-- **[Training System](https://teddashh.github.io/cases/Training-System/?lang=zh-TW)** · 工單寫著 120 件，推車上只有 108 件。[試著接手這一班](https://teddashh.github.io/Training-System/demo/?lang=zh-TW&course=handover)，再換一張工單考考自己。我把 SCORM 2004 完課紀錄與考試成績分開，讓講師看得出學員能否把規則用在新情境裡。
+## 正在線上運作。
 
-## 資訊檢索與人的判斷
+<p><img src="./assets/profile-section-production-zh.svg" width="100%" alt="正在線上運作。"></p>
 
-在佛羅里達理工學院攻讀電腦資訊系統碩士時，我做了一個能查詢 YouTube、ESPN 和 Google 的瀏覽器工具列，也提出把程式答不出來的問題轉交給人的構想。現在我更關心人接手以後，能憑什麼判斷答案是否可靠。在 [AI-Sister 桌面預覽版](https://teddashh.github.io/cases/AI-Sister/?lang=zh-TW)，讀者可以逐句回查原始紀錄。在 [Ai-Sister Web](https://ai-sister.com/)，則可以比較不同模型的回答與相互評論。
+<table width="100%">
+  <tr>
+    <td width="32%" valign="top">
+      <img alt="LIVE / MULTI-AI" src="https://img.shields.io/badge/LIVE%20%2F%20MULTI-AI-1A7F37?style=flat-square"><br><br>
+      <strong><a href="https://ai-sister.com">Ai-Sister Web ↗</a></strong><br>
+      <sub>一個輸入，四套 AI。</sub>
+    </td>
+    <td width="68%" valign="top">
+      原本 Ai-Sister 服務背後、正式上線的 Web App，同時調度 ChatGPT、Claude、Gemini、Grok；支援平行對話、結構化辯論、八步 Coding Loop、多輪圓桌與單一 Agent 模式。它和下方較新的開源 AI-Sister 桌面記憶夥伴是不同產品。<br><br>
+      <code>Hono</code> <code>React</code> <code>SQLite</code> <code>SSE</code> <code>Oracle Cloud ARM</code><br><br>
+      <a href="https://ted-h-com.github.io/multi-ai-chat/?lang=zh-TW">看看它從哪裡開始 →</a>
+    </td>
+  </tr>
+</table>
 
-我也參與 [FreeTWAI 自由工坊](https://teddashh.github.io/cases/freedom-platform/?lang=zh-TW) 的開發、程式碼審查與版本發布。其中一項修改，讓會員在預覽代理程式連線時，就能看出哪些操作還需要授權。
+---
 
-## 公開專案與協作
+## 公開作品。
 
-[專案索引](./projects/README.md) · [作品集閱讀說明](https://github.com/TED-H-com/teddashh/blob/main/docs/portfolio.md)
+<p><img src="./assets/profile-section-public-zh.svg" width="100%" alt="公開作品。"></p>
 
 <!-- projects:start -->
 <!-- Generated from hub.json in TED-H-com/ted-h-com.github.io by kit/render_profile.py. -->
 
-這裡收錄 29 個專案。展開下方四個分類，可查看專案用途、進度與原始碼。
+22 個原創公開專案，分成四組。點標題會打開該專案自己的中英雙語介紹頁，頁面裡也老實寫出目前的狀態。徽章都是即時的。
 
-<details>
-<summary><strong>製造與企業資訊</strong> (5)</summary>
-
-<table width="100%">
-  <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/Training-System/?lang=zh-TW">Training System</a></strong><br><sub>持續開發</sub></td>
-    <td>交班主管需要知道員工遇到新工單時，能否正確判斷哪些貨可以放行。我在訓練系統中把出席、完課與考試結果分開記錄。<br><sub><a href="https://github.com/teddashh/Training-System">原始碼 ↗</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/helpdesk-system/?lang=zh-TW">Relay Desk</a></strong><br><sub>持續開發</sub></td>
-    <td>我把報修工單與資產履歷串在一起。服務台人員在同一畫面就能確認筆電由誰保管、查閱歷次報修紀錄並回覆使用者。<br><sub><a href="https://github.com/teddashh/helpdesk-system">原始碼 ↗</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/ai-security-scanner/?lang=zh-TW">ai-security-scanner</a></strong><br><sub>持續開發</sub></td>
-    <td>這次到底查了哪些項目？我整合多套資安工具的報告，讓審查人員能追溯每項發現的出處，也看得出哪些檢查還沒完成。<br><sub><a href="https://github.com/TED-H-com/ai-security-scanner">原始碼 ↗</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/Freedom-VPN/?lang=zh-TW">Freedom VPN</a></strong><br><sub>持續開發</sub></td>
-    <td>連線由 NetBird 負責。我另外開發會員與用量管理服務，讓管理員能核對同一會員經不同裝置和出口節點產生的流量。<br><sub><a href="https://github.com/TED-H-com/Freedom-VPN">原始碼 ↗</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/idn-homograph-example/?lang=zh-TW">IDN Homograph Demo</a></strong><br><sub>筆記</sub></td>
-    <td>我設計了一份雙語資安練習，讓同仁比較兩個相似的網址，找出哪一個字元讓它們指向不同網域。<br><sub><a href="https://github.com/TED-H-com/idn-homograph-example">原始碼 ↗</a></sub></td>
-  </tr>
-</table>
-
-</details>
-
-<details>
-<summary><strong>AI 應用</strong> (9)</summary>
+<p><img src="./assets/profile-group-ai-tools-zh.svg" width="100%" alt="01 / AI 工具"></p>
 
 <table width="100%">
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/Control-AI-Chat/?lang=zh-TW">Control AI Chat</a></strong><br><sub>持續開發</sub></td>
-    <td>我設計的自架 AI 對話系統讓管理員依群組開放模型、設定預算。稽核人員可以核對每次請求的政策檢查結果與實際費用。<br><sub><a href="https://github.com/TED-H-com/Control-AI-Chat">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/multi-ai-chat-desktop/?lang=zh-TW">Multi-AI Chat Desktop</a></strong><br>
+      <img alt="穩定" src="https://img.shields.io/badge/%E7%A9%A9%E5%AE%9A-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      把四個已登入的 AI 服務放在同一個桌面工作空間，支援引導式審查、檢查點與重播。正式版 v1.9.11，功能已凍結，持續維護相容性。<br><br>
+      <a href="https://github.com/TED-H-com/multi-ai-chat-desktop/stargazers"><img alt="Multi-AI Chat Desktop stars" src="https://img.shields.io/github/stars/TED-H-com/multi-ai-chat-desktop?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/multi-ai-chat-desktop/releases/latest"><img alt="Multi-AI Chat Desktop release" src="https://img.shields.io/github/v/release/TED-H-com/multi-ai-chat-desktop?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>Tauri 2</code> <code>React</code> <code>TypeScript</code> <code>Rust</code><br><br>
+      <a href="https://ted-h-com.github.io/multi-ai-chat-desktop/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/multi-ai-chat-desktop">原始碼 ↗</a> · <a href="https://github.com/TED-H-com/multi-ai-chat-desktop/releases/latest">下載 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/AI-Sister/?lang=zh-TW">AI-Sister</a></strong><br><sub>早期階段</sub></td>
-    <td>桌面助理提到一項過去的決定，該怎麼查證？我把本機檢索和畫面紀錄連在一起，讓使用者能逐句點開出處。<br><sub><a href="https://github.com/TED-H-com/AI-Sister">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/AI-Sister/">AI-Sister</a></strong><br>
+      <img alt="持續開發" src="https://img.shields.io/badge/%E6%8C%81%E7%BA%8C%E9%96%8B%E7%99%BC-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      桌面記憶夥伴，在本機記錄、辨識畫面文字，回答可點回來源。Alpha.174 提供 Windows 與 Ubuntu X11 下載，macOS 仍待交付。<br><br>
+      <a href="https://github.com/TED-H-com/AI-Sister/stargazers"><img alt="AI-Sister stars" src="https://img.shields.io/github/stars/TED-H-com/AI-Sister?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/AI-Sister/releases"><img alt="AI-Sister release" src="https://img.shields.io/github/v/release/TED-H-com/AI-Sister?include_prereleases&amp;style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>Tauri 2</code> <code>Rust</code> <code>SQLite</code> <code>Local OCR</code><br><br>
+      <a href="https://ted-h-com.github.io/AI-Sister/">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/AI-Sister">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-chat-desktop/?lang=zh-TW">Multi-AI Chat Desktop</a></strong><br><sub>穩定</sub></td>
-    <td>定稿時，早先的反對意見可能已經不見了。我設計了快照與重播功能，讓審查者能回看各個 AI 服務如何質疑和修改答案。<br><sub><a href="https://github.com/TED-H-com/multi-ai-chat-desktop">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/multi-ai-chat/?lang=zh-TW">Multi-AI Chat</a></strong><br>
+      <img alt="持續開發" src="https://img.shields.io/badge/%E6%8C%81%E7%BA%8C%E9%96%8B%E7%99%BC-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      在 Chrome 側邊面板協調四個 AI 服務，可在重啟後接續工作流程。GitHub 提供 v0.5.4，Chrome 商店目前為 v0.3.0。<br><br>
+      <a href="https://github.com/TED-H-com/multi-ai-chat/stargazers"><img alt="Multi-AI Chat stars" src="https://img.shields.io/github/stars/TED-H-com/multi-ai-chat?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/multi-ai-chat/releases/latest"><img alt="Multi-AI Chat release" src="https://img.shields.io/github/v/release/TED-H-com/multi-ai-chat?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>Chrome MV3</code> <code>React</code> <code>TypeScript</code><br><br>
+      <a href="https://ted-h-com.github.io/multi-ai-chat/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/multi-ai-chat">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-chat/?lang=zh-TW">Multi-AI Chat</a></strong><br><sub>持續開發</sub></td>
-    <td>我開發的 Chrome 擴充功能透過同一個側邊面板協調多個 AI 對話，逐輪保存進度，讓背景服務重新啟動後仍可接續審查。<br><sub><a href="https://github.com/TED-H-com/multi-ai-chat">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/multi-ai-terminal/?lang=zh-TW">Multi-AI Terminal</a></strong><br>
+      <img alt="暫停開發" src="https://img.shields.io/badge/%E6%9A%AB%E5%81%9C%E9%96%8B%E7%99%BC-465D76?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      本機工作台，在 Claude Code、Codex、Grok、Antigravity 的 headless runtime 上跑分階段的多 agent 工作流程，有關卡，也有可重播的證據紀錄。<br><br>
+      <a href="https://github.com/TED-H-com/multi-ai-terminal/stargazers"><img alt="Multi-AI Terminal stars" src="https://img.shields.io/github/stars/TED-H-com/multi-ai-terminal?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/multi-ai-terminal/releases/latest"><img alt="Multi-AI Terminal release" src="https://img.shields.io/github/v/release/TED-H-com/multi-ai-terminal?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>Tauri 2</code><br><br>
+      <a href="https://ted-h-com.github.io/multi-ai-terminal/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/multi-ai-terminal">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/multi-ai-terminal/?lang=zh-TW">Multi-AI Terminal</a></strong><br><sub>暫停開發</sub></td>
-    <td>我把程式產生、審查和驗證分成三個階段。審查人員可以在本機查閱每次決定所依據的修改內容與測試紀錄。<br><sub><a href="https://github.com/TED-H-com/multi-ai-terminal">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/metamuse-cli/?lang=zh-TW">MetaMuse CLI</a></strong><br>
+      <img alt="早期階段" src="https://img.shields.io/badge/%E6%97%A9%E6%9C%9F%E9%9A%8E%E6%AE%B5-0969DA?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      在自己的電腦上保存留言、字幕與附來源的草稿。0.1.0a2 alpha 支援本機匯入、文字搜尋與匯出。<br><br>
+      <a href="https://github.com/TED-H-com/metamuse-cli/stargazers"><img alt="MetaMuse CLI stars" src="https://img.shields.io/github/stars/TED-H-com/metamuse-cli?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/metamuse-cli/releases"><img alt="MetaMuse CLI release" src="https://img.shields.io/github/v/release/TED-H-com/metamuse-cli?include_prereleases&amp;style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>Python</code> <code>CLI</code> <code>MCP</code> <code>SQLite</code><br><br>
+      <a href="https://ted-h-com.github.io/metamuse-cli/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/metamuse-cli">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/ai-brainstorming/?lang=zh-TW">AI Brainstorming</a></strong><br><sub>暫停開發</sub></td>
-    <td>提案人可以先離開，等模型討論完再回來看書面意見。我把各輪發言保存下來，讓提案人能追查結論怎麼形成。<br><sub><a href="https://github.com/TED-H-com/ai-brainstorming">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/Web_Comfyui/?lang=zh-TW">Web ComfyUI</a></strong><br>
+      <img alt="持續開發" src="https://img.shields.io/badge/%E6%8C%81%E7%BA%8C%E9%96%8B%E7%99%BC-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      ComfyUI 的本機操作介面，整合圖片、影片、語音工作流、佇列與素材庫。靜態展示可試 107 個預先準備的案例，實際生成在自己的安裝環境執行。<br><br>
+      <a href="https://github.com/TED-H-com/Web_Comfyui/stargazers"><img alt="Web ComfyUI stars" src="https://img.shields.io/github/stars/TED-H-com/Web_Comfyui?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/Web_Comfyui/releases/latest"><img alt="Web ComfyUI release" src="https://img.shields.io/github/v/release/TED-H-com/Web_Comfyui?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>Python</code> <code>ComfyUI</code> <code>JavaScript</code><br><br>
+      <a href="https://ted-h-com.github.io/Web_Comfyui/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/Web_Comfyui">原始碼 ↗</a> · <a href="https://ted-h-com.github.io/Web_Comfyui/demo/">互動展示 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/claude-idea-review-skill/?lang=zh-TW">Claude Idea Review Skill</a></strong><br><sub>工具倉庫</sub></td>
-    <td>我撰寫的 Claude Code 技能從四個角度審查提案，列出下一步要驗證的假設，以及應該停止投入的條件。<br><sub><a href="https://github.com/TED-H-com/claude-idea-review-skill">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/ai-brainstorming/?lang=zh-TW">AI Brainstorming</a></strong><br>
+      <img alt="暫停開發" src="https://img.shields.io/badge/%E6%9A%AB%E5%81%9C%E9%96%8B%E7%99%BC-465D76?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      點子審查的小型網頁 app：選 5、12 或 16 輪，先離開，之後用連結或 email 拿到 Markdown 報告。<br><br>
+      <a href="https://github.com/TED-H-com/ai-brainstorming/stargazers"><img alt="AI Brainstorming stars" src="https://img.shields.io/github/stars/TED-H-com/ai-brainstorming?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
+      <code>Hono</code> <code>React</code> <code>SQLite</code> <code>OpenRouter</code><br><br>
+      <a href="https://ted-h-com.github.io/ai-brainstorming/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/ai-brainstorming">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/metamuse-cli/?lang=zh-TW">MetaMuse CLI</a></strong><br><sub>早期階段</sub></td>
-    <td>編輯核對引文時，需要前後文。我把草稿連回匯入的留言與逐字稿，讓編輯能在本機搜尋並核對原文。<br><sub><a href="https://github.com/TED-H-com/metamuse-cli">原始碼 ↗</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/Web_Comfyui/?lang=zh-TW">Web ComfyUI</a></strong><br><sub>持續開發</sub></td>
-    <td>創作者送出影音生成工作前，可以先確認需要哪些模型和處理步驟。我把這些條件、素材與歷次工作紀錄放進同一個 ComfyUI 介面。<br><sub><a href="https://github.com/TED-H-com/Web_Comfyui">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/claude-idea-review-skill/?lang=zh-TW">Claude Idea Review Skill</a></strong><br>
+      <img alt="穩定" src="https://img.shields.io/badge/%E7%A9%A9%E5%AE%9A-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      Claude Code skill：在你花時間動手之前，先讓點子經過 5、12 或 16 輪的審查。<br><br>
+      <a href="https://github.com/TED-H-com/claude-idea-review-skill/stargazers"><img alt="Claude Idea Review Skill stars" src="https://img.shields.io/github/stars/TED-H-com/claude-idea-review-skill?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
+      <code>Claude Code skill</code> <code>Python</code><br><br>
+      <a href="https://ted-h-com.github.io/claude-idea-review-skill/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/claude-idea-review-skill">原始碼 ↗</a>
+    </td>
   </tr>
 </table>
 
-</details>
-
-<details>
-<summary><strong>代理程式維運</strong> (9)</summary>
+<p><img src="./assets/profile-group-agents-zh.svg" width="100%" alt="02 / Agent 基礎建設"></p>
 
 <table width="100%">
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/AI-Intune/?lang=zh-TW">AI-Intune</a></strong><br><sub>持續開發</sub></td>
-    <td>我為執行 AI 程式開發工具的電腦設計管理系統，逐台核對指定設定與實際回報。擴大部署之前，再由另一台主機驗證結果。<br><sub><a href="https://github.com/TED-H-com/AI-Intune">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/bat-agent-connector/?lang=zh-TW">Better Agent Dashboard</a></strong><br>
+      <img alt="早期階段" src="https://img.shields.io/badge/%E6%97%A9%E6%9C%9F%E9%9A%8E%E6%AE%B5-0969DA?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      Better Agent Terminal 的非官方配套儀表板，有網頁版與桌面版，把 GitHub 議題、agent 工作、審查決定與交付紀錄串在一起。目前是開發預覽版 v0.2.23，互動展示使用合成資料。<br><br>
+      <a href="https://github.com/TED-H-com/bat-agent-connector/stargazers"><img alt="Better Agent Dashboard stars" src="https://img.shields.io/github/stars/TED-H-com/bat-agent-connector?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/bat-agent-connector/releases/latest"><img alt="Better Agent Dashboard release" src="https://img.shields.io/github/v/release/TED-H-com/bat-agent-connector?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>Python</code> <code>Web</code> <code>Tauri</code> <code>MCP</code><br><br>
+      <a href="https://ted-h-com.github.io/bat-agent-connector/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/bat-agent-connector">原始碼 ↗</a> · <a href="https://ted-h-com.github.io/bat-agent-connector/demo/">互動展示 ↗</a> · <a href="https://github.com/TED-H-com/bat-agent-connector/releases">版本下載 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/bat-agent-connector/?lang=zh-TW">Better Agent Dashboard</a></strong><br><sub>持續開發</sub></td>
-    <td>專案負責人可以從原始討論追溯到變更核准與交付紀錄。我為使用 Better Agent Terminal 的團隊開發儀表板，把這些紀錄串起來。<br><sub><a href="https://github.com/TED-H-com/bat-agent-connector">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/openclaw-hermes-watcher/?lang=zh-TW">openclaw-hermes-watcher</a></strong><br>
+      <img alt="穩定" src="https://img.shields.io/badge/%E7%A9%A9%E5%AE%9A-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      OpenClaw 主機的守護型演化層：Hermes 研究並提案，Bash watcher 照規則每分鐘檢查防寫的政策基準，高風險的變更留給操作者決定。<br><br>
+      <a href="https://github.com/TED-H-com/openclaw-hermes-watcher/stargazers"><img alt="openclaw-hermes-watcher stars" src="https://img.shields.io/github/stars/TED-H-com/openclaw-hermes-watcher?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/openclaw-hermes-watcher/releases/latest"><img alt="openclaw-hermes-watcher release" src="https://img.shields.io/github/v/release/TED-H-com/openclaw-hermes-watcher?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>Bash</code> <code>systemd</code> <code>YAML</code><br><br>
+      <a href="https://ted-h-com.github.io/openclaw-hermes-watcher/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/openclaw-hermes-watcher">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/agentic-smart-home/?lang=zh-TW">Agentic Smart Home</a></strong><br><sub>持續開發</sub></td>
-    <td>我開發的 Home Assistant 本機整合會列出新發現的裝置，由管理員逐項核對，再決定是否加入。<br><sub><a href="https://github.com/TED-H-com/agentic-smart-home">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/TokenMonster/?lang=zh-TW">TokenMonster</a></strong><br>
+      <img alt="暫停開發" src="https://img.shields.io/badge/%E6%9A%AB%E5%81%9C%E9%96%8B%E7%99%BC-465D76?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      在你自己的電腦上追蹤 Claude Code、Codex、Gemini CLI、Grok Build 的 token 用量，有即時儀表板，陪伴角色會隨真實里程碑成長。<br><br>
+      <a href="https://github.com/TED-H-com/TokenMonster/stargazers"><img alt="TokenMonster stars" src="https://img.shields.io/github/stars/TED-H-com/TokenMonster?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/TokenMonster/releases"><img alt="TokenMonster release" src="https://img.shields.io/github/v/release/TED-H-com/TokenMonster?include_prereleases&amp;style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>TypeScript</code> <code>Electron</code> <code>Node.js</code> <code>SQLite</code><br><br>
+      <a href="https://ted-h-com.github.io/TokenMonster/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/TokenMonster">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/TokenMonster/?lang=zh-TW">TokenMonster</a></strong><br><sub>暫停開發</sub></td>
-    <td>四種 AI 開發工具各自記錄用量。我把本機紀錄整理成一致的格式，方便使用者按日期、服務商與模型比較 token 消耗量。<br><sub><a href="https://github.com/TED-H-com/TokenMonster">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/clawd-lobster/?lang=zh-TW">Clawd-Lobster</a></strong><br>
+      <img alt="暫停開發" src="https://img.shields.io/badge/%E6%9A%AB%E5%81%9C%E9%96%8B%E7%99%BC-465D76?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      包在 Claude Code CLI 外面的實驗性工具組：四個角色的規格小組（架構、審查、實作、測試）、每個工作區各自的記憶，以及跨機器的 Git 定時同步。目前不再維護。<br><br>
+      <a href="https://github.com/TED-H-com/clawd-lobster/stargazers"><img alt="Clawd-Lobster stars" src="https://img.shields.io/github/stars/TED-H-com/clawd-lobster?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
+      <code>Python</code> <code>MCP</code> <code>SQLite</code> <code>Claude Code</code><br><br>
+      <a href="https://ted-h-com.github.io/clawd-lobster/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/clawd-lobster">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/mcp-memory-server/?lang=zh-TW">MCP Memory Server</a></strong><br><sub>暫停開發</sub></td>
-    <td>專案做過哪些決定，還有哪些問題沒解決？我在每個工作區分開保存這兩種紀錄，讓 AI 助理能透過 MCP 查詢。<br><sub><a href="https://github.com/TED-H-com/mcp-memory-server">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/mcp-memory-server/?lang=zh-TW">MCP Memory Server</a></strong><br>
+      <img alt="暫停開發" src="https://img.shields.io/badge/%E6%9A%AB%E5%81%9C%E9%96%8B%E7%99%BC-465D76?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      給 agent 用的長期記憶 MCP 伺服器：決策、已解決的問題、待回答的問題與知識，每個工作區一個 SQLite 檔案。v0.1.0，2026 年 3 月起不再積極維護。<br><br>
+      <a href="https://github.com/TED-H-com/mcp-memory-server/stargazers"><img alt="MCP Memory Server stars" src="https://img.shields.io/github/stars/TED-H-com/mcp-memory-server?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
+      <code>Python</code> <code>FastMCP</code> <code>SQLite</code><br><br>
+      <a href="https://ted-h-com.github.io/mcp-memory-server/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/mcp-memory-server">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/openclaw-hermes-watcher/?lang=zh-TW">openclaw-hermes-watcher</a></strong><br><sub>穩定</sub></td>
-    <td>我在既有的 OpenClaw 環境加入監控與核准規則。Hermes 提出更新建議，高風險變更交由管理員審核。<br><sub><a href="https://github.com/TED-H-com/openclaw-hermes-watcher">原始碼 ↗</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/bat-cowork/?lang=zh-TW">bat-cowork</a></strong><br><sub>早期階段</sub></td>
-    <td>我以原型測試多人協作方式，由一人指揮開發代理，其他人留言或提出修改建議。桌面版仍在開發中。<br><sub><a href="https://github.com/TED-H-com/bat-cowork">原始碼 ↗</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/clawd-lobster/?lang=zh-TW">Clawd-Lobster</a></strong><br><sub>暫停開發</sub></td>
-    <td>我用 Claude Code 和 Git 測試跨電腦協作，讓團隊換機時能一併取得設計審查紀錄、專案背景與程式碼。<br><sub><a href="https://github.com/TED-H-com/clawd-lobster">原始碼 ↗</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/agy-openai-shim/?lang=zh-TW">agy-openai-shim</a></strong><br><sub>早期階段</sub></td>
-    <td>這個本機轉接工具能把 OpenAI 格式的對話請求交給 Antigravity 命令列處理。我在既有開源用戶端上加了一層 Python 介面。<br><sub><a href="https://github.com/TED-H-com/agy-openai-shim">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/bat-cowork/?lang=zh-TW">bat-cowork</a></strong><br>
+      <img alt="早期階段" src="https://img.shields.io/badge/%E6%97%A9%E6%9C%9F%E9%9A%8E%E6%AE%B5-0969DA?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      伺服器優先的協作工作站：Paseo 衍生的 daemon，加上 Better Agent Terminal 桌面端。仍在開發中，尚未發布。<br><br>
+      <a href="https://github.com/TED-H-com/bat-cowork/stargazers"><img alt="bat-cowork stars" src="https://img.shields.io/github/stars/TED-H-com/bat-cowork?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
+      <code>TypeScript</code> <code>Node.js</code> <code>Tauri</code><br><br>
+      <a href="https://ted-h-com.github.io/bat-cowork/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/bat-cowork">原始碼 ↗</a>
+    </td>
   </tr>
 </table>
 
-</details>
-
-<details>
-<summary><strong>社群與實驗</strong> (6)</summary>
+<p><img src="./assets/profile-group-security-zh.svg" width="100%" alt="03 / 資安與 IT"></p>
 
 <table width="100%">
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/freedom-platform/?lang=zh-TW">Freedom Platform · FreeTWAI</a></strong><br><sub>持續開發</sub></td>
-    <td>我參與維護自由工坊的社群平台，標示仍在預覽階段的代理權限、修正已下架公會的連結，並協助發布版本。<br><sub><a href="https://github.com/FreeTWAI/freedom-platform">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/Control-AI-Chat/?lang=zh-TW">Control AI Chat</a></strong><br>
+      <img alt="持續開發" src="https://img.shields.io/badge/%E6%8C%81%E7%BA%8C%E9%96%8B%E7%99%BC-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      自架 AI 聊天系統，依群組管理模型權限，逐則檢查提示詞與回覆，並提供預算保留、以雜湊鏈串接的稽核紀錄與資料保留控制。目前版本 v1.0.4，使用自己的供應商憑證。<br><br>
+      <a href="https://github.com/TED-H-com/Control-AI-Chat/stargazers"><img alt="Control AI Chat stars" src="https://img.shields.io/github/stars/TED-H-com/Control-AI-Chat?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/Control-AI-Chat/releases/latest"><img alt="Control AI Chat release" src="https://img.shields.io/github/v/release/TED-H-com/Control-AI-Chat?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>TypeScript</code> <code>Hono</code> <code>React</code> <code>SQLite</code> <code>Docker</code><br><br>
+      <a href="https://ted-h-com.github.io/Control-AI-Chat/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/Control-AI-Chat">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/pdf-helper/?lang=zh-TW">PDF Helper</a></strong><br><sub>持續開發</sub></td>
-    <td>使用者能逐步比對同一頁 PDF 處理前後的差異。我設計的批次復原機制會保留已完成的檔案，只重試未完成的項目。<br><sub><a href="https://github.com/teddashh/pdf-helper">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/AI-Intune/?lang=zh-TW">AI-Intune</a></strong><br>
+      <img alt="持續開發" src="https://img.shields.io/badge/%E6%8C%81%E7%BA%8C%E9%96%8B%E7%99%BC-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      管理 AI 機器的控制平臺：註冊主機、部署軟體設定、驗證工作並保留證據。Linux 已部署，macOS 與 Windows 仍待實機驗收。<br><br>
+      <a href="https://github.com/TED-H-com/AI-Intune/stargazers"><img alt="AI-Intune stars" src="https://img.shields.io/github/stars/TED-H-com/AI-Intune?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/AI-Intune/releases/latest"><img alt="AI-Intune release" src="https://img.shields.io/github/v/release/TED-H-com/AI-Intune?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>Go</code> <code>Linux</code><br><br>
+      <a href="https://ted-h-com.github.io/AI-Intune/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/AI-Intune">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/slides-helper/?lang=zh-TW">Slides Helper</a></strong><br><sub>持續開發</sub></td>
-    <td>我開發的簡報編輯工具會並排顯示原稿與 AI 改稿。作者可逐頁選擇要採用的變更，也能還原先前版本。<br><sub><a href="https://github.com/teddashh/slides-helper">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/ai-security-scanner/?lang=zh-TW">ai-security-scanner</a></strong><br>
+      <img alt="持續開發" src="https://img.shields.io/badge/%E6%8C%81%E7%BA%8C%E9%96%8B%E7%99%BC-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      桌面資安工作台，在固定版本的容器裡執行 25 種開放原始碼掃描工具，把證據整理成一份報告，涵蓋範圍與發現事項分開呈現。目前版本 v0.9.1，提供 Windows、macOS 與 Linux 安裝檔。<br><br>
+      <a href="https://github.com/TED-H-com/ai-security-scanner/stargazers"><img alt="ai-security-scanner stars" src="https://img.shields.io/github/stars/TED-H-com/ai-security-scanner?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/ai-security-scanner/releases/latest"><img alt="ai-security-scanner release" src="https://img.shields.io/github/v/release/TED-H-com/ai-security-scanner?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>Rust</code> <code>Tauri</code> <code>React</code><br><br>
+      <a href="https://ted-h-com.github.io/ai-security-scanner/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/ai-security-scanner">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/freeworkshop-issue-assets/?lang=zh-TW">freeworkshop-issue-assets</a></strong><br><sub>工具倉庫</sub></td>
-    <td>問題還沒解決，Discord 附件連結就可能已經過期。我為自由工坊維護公開截圖庫，保存 GitHub 問題回報所需的畫面。<br><sub><a href="https://github.com/teddashh/freeworkshop-issue-assets">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/Freedom-VPN/">Freedom VPN</a></strong><br>
+      <img alt="早期階段" src="https://img.shields.io/badge/%E6%97%A9%E6%9C%9F%E9%9A%8E%E6%AE%B5-0969DA?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      在自己的主機上經營會員制 VPN 的平台：連線由自架的 NetBird 協調，Freedom VPN 管理訂閱、裝置、用量與 Ubuntu 出口節點。v1.0.1 供自行架設，沒有對外營運的 Freedom VPN 服務。<br><br>
+      <a href="https://github.com/TED-H-com/Freedom-VPN/stargazers"><img alt="Freedom VPN stars" src="https://img.shields.io/github/stars/TED-H-com/Freedom-VPN?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a> <a href="https://github.com/TED-H-com/Freedom-VPN/releases/latest"><img alt="Freedom VPN release" src="https://img.shields.io/github/v/release/TED-H-com/Freedom-VPN?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=release"></a><br><br>
+      <code>Go</code> <code>NetBird</code> <code>PostgreSQL</code> <code>React</code><br><br>
+      <a href="https://ted-h-com.github.io/Freedom-VPN/">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/Freedom-VPN">原始碼 ↗</a>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/zhan-dou-tuo-luo/?lang=zh-TW">AI 教你打陀螺</a></strong><br><sub>筆記</sub></td>
-    <td>我把 AI-Sister 的討論整理成繁體中文練習筆記，分析如何依戰鬥陀螺 Beyblade X 的計分規則安排三顆陀螺的出賽順序。<br><sub><a href="https://github.com/TED-H-com/zhan-dou-tuo-luo">原始碼 ↗</a></sub></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong><a href="https://teddashh.github.io/cases/reset-therapy/?lang=zh-TW">重置 Therapy</a></strong><br><sub>小玩具</sub></td>
-    <td>我把等待 AI 額度重置的經驗做成瀏覽器小遊戲。玩家按下模擬計數器的重置鍵，就能放出金龍。<br><sub><a href="https://github.com/TED-H-com/reset-therapy">原始碼 ↗</a></sub></td>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/idn-homograph-example/?lang=zh-TW">IDN Homograph Demo</a></strong><br>
+      <img alt="穩定" src="https://img.shields.io/badge/%E7%A9%A9%E5%AE%9A-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      一頁式的中英雙語資安意識示範：看看長得一模一樣的 Unicode 網域，怎麼冒充真的網站。<br><br>
+      <a href="https://github.com/TED-H-com/idn-homograph-example/stargazers"><img alt="IDN Homograph Demo stars" src="https://img.shields.io/github/stars/TED-H-com/idn-homograph-example?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code><br><br>
+      <a href="https://ted-h-com.github.io/idn-homograph-example/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/idn-homograph-example">原始碼 ↗</a> · <a href="https://project-9ogsa.vercel.app">線上示範 ↗</a>
+    </td>
   </tr>
 </table>
 
-</details>
+<p><img src="./assets/profile-group-small-zh.svg" width="100%" alt="04 / 小作品與筆記"></p>
 
-<p align="right"><a href="https://teddashh.github.io/?lang=zh-TW"><strong>全部 29 個專案介紹頁 →</strong></a></p>
+<table width="100%">
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/reset-therapy/?lang=zh-TW">重置 Therapy</a></strong><br>
+      <img alt="小玩具" src="https://img.shields.io/badge/%E5%B0%8F%E7%8E%A9%E5%85%B7-B22234?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      中英雙語的抗倦怠小玩具：看著四個假的 AI 額度面板燒光，再讓黃金龍幫你重置。<br><br>
+      <a href="https://github.com/TED-H-com/reset-therapy/stargazers"><img alt="Reset Therapy stars" src="https://img.shields.io/github/stars/TED-H-com/reset-therapy?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
+      <code>HTML</code> <code>JavaScript</code><br><br>
+      <a href="https://ted-h-com.github.io/reset-therapy/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/reset-therapy">原始碼 ↗</a> · <a href="https://ted-h-com.github.io/reset-therapy/play/?lang=zh">開始玩 ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://ted-h-com.github.io/zhan-dou-tuo-luo/?lang=zh-TW">AI 教你打陀螺</a></strong><br>
+      <img alt="筆記" src="https://img.shields.io/badge/%E7%AD%86%E8%A8%98-0969DA?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      戰鬥陀螺 Beyblade X 中文筆記：為什麼決定勝負的是分數而不是誰轉得最久，以及怎麼配 3v3 牌組。<br><br>
+      <a href="https://github.com/TED-H-com/zhan-dou-tuo-luo/stargazers"><img alt="AI Beyblade X Notes stars" src="https://img.shields.io/github/stars/TED-H-com/zhan-dou-tuo-luo?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
+      <code>Markdown</code> <code>繁體中文</code><br><br>
+      <a href="https://ted-h-com.github.io/zhan-dou-tuo-luo/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/zhan-dou-tuo-luo">原始碼 ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://teddashh.github.io/freeworkshop-issue-assets/?lang=zh-TW">freeworkshop-issue-assets</a></strong><br>
+      <img alt="工具倉庫" src="https://img.shields.io/badge/%E5%B7%A5%E5%85%B7%E5%80%89%E5%BA%AB-0A2342?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      自由工坊社群機器人從 Discord 開 GitHub issue 時用的圖片倉庫，因為 Discord 附件連結會過期。<br><br>
+      <a href="https://github.com/teddashh/freeworkshop-issue-assets/stargazers"><img alt="freeworkshop-issue-assets stars" src="https://img.shields.io/github/stars/teddashh/freeworkshop-issue-assets?style=flat-square&amp;labelColor=0A2342&amp;color=0969DA&amp;label=stars"></a><br><br>
+      <code>GitHub</code> <code>Discord bot</code><br><br>
+      <a href="https://teddashh.github.io/freeworkshop-issue-assets/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/teddashh/freeworkshop-issue-assets">原始碼 ↗</a>
+    </td>
+  </tr>
+</table>
+
+<p align="right"><a href="https://teddashh.github.io/?lang=zh-TW"><strong>全部 22 個專案介紹頁 →</strong></a></p>
 <!-- projects:end -->
 
-## 過去一年的 GitHub 活動
+---
+
+## 過去一年。
 
 <p align="center">
   <picture>
@@ -222,4 +474,70 @@
   </picture>
 </p>
 
-<p align="center"><sub>公開活動統計由我維護的 <a href="https://github.com/TED-H-com/github-profile-summary-cards">github-profile-summary-cards</a> 產生。</sub></p>
+<p align="center"><sub>只用公開資料，每天自動更新，圖是我 fork 的 <a href="https://github.com/TED-H-com/github-profile-summary-cards">github-profile-summary-cards</a> 畫的。</sub></p>
+
+---
+
+## 我怎麼做。
+
+<table width="100%">
+  <tr>
+    <td width="10%" align="center"><code>01</code></td>
+    <td width="90%"><strong>維運優先。</strong><br>能在真實環境穩定跑幾個月，比在 demo 裡顯得聰明更重要。</td>
+  </tr>
+  <tr>
+    <td width="10%" align="center"><code>02</code></td>
+    <td width="90%"><strong>人類保有權限。</strong><br>Agent 可以研究與受限執行；權限和升級決策必須始終明確。</td>
+  </tr>
+  <tr>
+    <td width="10%" align="center"><code>03</code></td>
+    <td width="90%"><strong>預設可延續。</strong><br>狀態能保存、工作能恢復、決策可稽核，失敗也必須留下證據。</td>
+  </tr>
+</table>
+
+## 技術棧。
+
+**產品系統**
+
+`TypeScript` · `React` · `Hono` · `Tauri` · `Rust` · `Go` · `Python` · `MCP` · `SQLite` · `PostgreSQL` · `Oracle` · `Bash`
+
+**企業維運**
+
+`M365` · `Entra ID` · `條件式存取` · `Intune` · `SIEM / MDR` · `EDR` · `SharePoint Online` · `Google Workspace` · `Salesforce` · `Dynamics NAV` · `MES / OEE` · `Domo` · `NIST CSF` · `ISO 27001`
+
+## 現在。
+
+```text
+current-focus/
+├── 調度  Claude · GPT · Gemini · 本地模型
+├── 治理  明確角色 · 人類權限 · 誠實評分
+└── 維運  Production 系統 · 每天運作
+```
+
+<details>
+<summary><strong>完整經歷。</strong></summary>
+
+**台灣，1985-2008。** 中央大學資工系；管理校園網路、共同開發營運至今 20+ 年的 MUD，也經營過全校最高人氣的 BBS 個版。
+
+**美國，2008 至今。** 取得 CIS 碩士後，在真實企業裡做了近 20 年的身分、端點、ERP、BI、CRM 與資安維運。
+
+*製造業，2010 至 2019 年。* 進一家濕紙巾製造廠的時候，公司還沒有專任的 IT，離開時我是資訊暨組織發展主管。三座工廠重新導入 ERP，我負責系統架構，批號追溯和 MRP 都在裡面，總帳歷史移轉回 2007 年。100 多台包裝機和充填機接上 MES，OEE 報表每天自動出。500 多項候選指標收斂成大約 100 項 KPI，每個月在董事會議檢討。2018 年勒索軟體把伺服器連同本地備份一起加密，我們靠異地備份在大約 48 小時內把 ERP 還原，沒有付贖金。
+
+*自己的事業，2019 至 2021 年。* 加入一家和牛進口商的創始團隊，負責日常營運，2020 年 3 月開了直接賣給消費者的和牛店。
+
+*資安、身分與 Microsoft 365，2021 年至今。* 在一家石化製造商，到職頭幾個月寫了資安差距分析。之後和基礎架構團隊、外部廠商把 SIEM、SOC/MDR、EDR、Intune、條件式存取、WAF 阻擋模式、紅隊演練、資安意識訓練一項一項做成日常作業。和團隊一起規劃了 Office 365 信箱移轉，SharePoint Online 是我提的建議，2024 年動手移轉。
+
+**現在。** 把這個 Operator 視角帶進 AI 產品：不只問「哪段 Code 最聰明」，而是問「人們會不會信任、採用、救得回來，而且願意一直使用？」
+
+2026 年我回頭寫程式，和 AI 開發助理一起寫，做出來的工具開源。失敗的過程寫在 ted-h.com 的文章裡，其中一篇講一組 Agent 誠實計分之後只剩 51%，後來才做到 336 步通過 316 步。
+
+<a href="https://teddashh.github.io/experience/?lang=zh-TW"><strong>完整經歷頁 →</strong></a>
+
+</details>
+
+---
+
+<p align="center">
+  <code>台灣 → 美國</code><br><br>
+  <a href="https://ted-h.com">ted-h.com</a> · <a href="mailto:ted@ted-h.com">ted@ted-h.com</a>
+</p>

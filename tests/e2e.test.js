@@ -6,12 +6,12 @@ const path = require('path');
 test('E2E: Profile pages and navigation', async (t) => {
     await t.test('README.md should contain navigation to projects', () => {
         const content = fs.readFileSync(path.join(__dirname, '../README.md'), 'utf-8');
-        assert.ok(content.includes('projects/README.md') || content.includes('All 23 project pages'));
+        assert.ok(content.includes('projects/README.md') || /All \d+ project pages/.test(content));
     });
 
     await t.test('README.zh-TW.md should contain navigation to projects in Chinese', () => {
         const content = fs.readFileSync(path.join(__dirname, '../README.zh-TW.md'), 'utf-8');
-        assert.ok(content.includes('projects/README.md') || content.includes('全部 23 個專案'));
+        assert.ok(content.includes('projects/README.md') || /全部 \d+ 個專案/.test(content));
     });
 
     await t.test('README.md should link to README.zh-TW.md', () => {
