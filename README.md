@@ -21,7 +21,7 @@
 <p align="center">
   <a href="https://ai-sister.com"><strong>Visit Ai-Sister Web ↗</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://teddashh.github.io/"><strong>All 22 project pages →</strong></a>
+  <a href="https://teddashh.github.io/"><strong>All 23 project pages →</strong></a>
   &nbsp;·&nbsp;
   <a href="https://teddashh.github.io/experience/"><strong>Experience →</strong></a>
   &nbsp;·&nbsp;
@@ -34,7 +34,7 @@
       <strong>20 years</strong><br><sub>Enterprise IT</sub>
     </td>
     <td width="33%" align="center">
-      <strong>22 projects</strong><br><sub>Bilingual project pages</sub>
+      <strong>23 projects</strong><br><sub>Bilingual project pages</sub>
     </td>
     <td width="33%" align="center">
       <strong>4 AI systems</strong><br><sub>Claude · GPT · Gemini · Grok</sub>
@@ -171,7 +171,7 @@ Each arrow runs from earlier work to the place where the same method is used in 
 <!-- projects:start -->
 <!-- Generated from hub.json in TED-H-com/ted-h-com.github.io by kit/render_profile.py. -->
 
-22 original public repositories in four groups. Each title opens the project's own page in English and Traditional Chinese, with an honest status section. Badges are live.
+Browse 23 projects in English or Traditional Chinese. Each page lists the project’s status and source availability.
 
 <p><img src="./assets/profile-group-ai-tools-en.svg" width="100%" alt="01 / AI tools"></p>
 
@@ -414,6 +414,18 @@ Each arrow runs from earlier work to the place where the same method is used in 
       <a href="https://ted-h-com.github.io/idn-homograph-example/">Project page ↗</a> · <a href="https://github.com/TED-H-com/idn-homograph-example">Source ↗</a> · <a href="https://project-9ogsa.vercel.app">Live demo ↗</a>
     </td>
   </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://teddashh.github.io/Line-Shop/">Line-Shop</a></strong><br>
+      <img alt="ACTIVE" src="https://img.shields.io/badge/ACTIVE-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      A self-hosted WooCommerce template for LINE group orders. Buyers confirm their items and delivery details. The shop can match payments and track fulfillment on the same order.<br><br>
+      <code>Private source / 原始碼不公開</code><br><br>
+      <code>WordPress</code> <code>WooCommerce</code> <code>LINE</code><br><br>
+      <a href="https://teddashh.github.io/Line-Shop/">Project page ↗</a> · <a href="https://teddashh.github.io/Line-Shop/demo/">Read-only demo ↗</a>
+    </td>
+  </tr>
 </table>
 
 <p><img src="./assets/profile-group-small-en.svg" width="100%" alt="04 / Small things and notes"></p>
@@ -457,7 +469,7 @@ Each arrow runs from earlier work to the place where the same method is used in 
   </tr>
 </table>
 
-<p align="right"><a href="https://teddashh.github.io/"><strong>All 22 project pages →</strong></a></p>
+<p align="right"><a href="https://teddashh.github.io/"><strong>All 23 project pages →</strong></a></p>
 <!-- projects:end -->
 
 ---

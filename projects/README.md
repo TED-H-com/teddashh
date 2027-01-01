@@ -6,7 +6,7 @@
 
 # Projects
 
-Each of these 22 repositories has its own bilingual page. The full directory lives at **[teddashh.github.io](https://teddashh.github.io/)**.
+Each of these 23 repositories has its own bilingual page. The full directory lives at **[teddashh.github.io](https://teddashh.github.io/)**.
 
 | Project | What it is | Status |
 |---|---|---|
@@ -29,6 +29,7 @@ Each of these 22 repositories has its own bilingual page. The full directory liv
 | **[ai-security-scanner](https://ted-h-com.github.io/ai-security-scanner/)** · [Source ↗](https://github.com/TED-H-com/ai-security-scanner) | A desktop security workbench that runs 25 open-source scanners in pinned containers and combines their evidence into one report, with coverage shown separately from findings. v0.9.1; Windows, macOS and Linux installers are available. | Active |
 | **[Freedom VPN](https://ted-h-com.github.io/Freedom-VPN/en/)** · [Source ↗](https://github.com/TED-H-com/Freedom-VPN) | A platform for running a membership-based VPN on your own hosts: self-hosted NetBird coordinates connections, and Freedom VPN manages subscriptions, devices, usage and Ubuntu exit nodes. v1.0.1 is published for self-hosting; there is no hosted Freedom VPN service. | Early stage |
 | **[IDN Homograph Demo](https://ted-h-com.github.io/idn-homograph-example/)** · [Source ↗](https://github.com/TED-H-com/idn-homograph-example) | A one-page bilingual awareness demo that shows how a look-alike Unicode domain can pass for the real one. | Stable |
+| **[Line-Shop](https://teddashh.github.io/Line-Shop/)** | A self-hosted WooCommerce template for LINE group orders. Buyers confirm their items and delivery details. The shop can match payments and track fulfillment on the same order. | Active |
 | **[Reset Therapy](https://ted-h-com.github.io/reset-therapy/)** · [Source ↗](https://github.com/TED-H-com/reset-therapy) | A bilingual anti-burnout toy: watch four fake AI quota panels burn down, then let golden dragons reset them. | Toy |
 | **[AI Beyblade X Notes](https://ted-h-com.github.io/zhan-dou-tuo-luo/)** · [Source ↗](https://github.com/TED-H-com/zhan-dou-tuo-luo) | Chinese-first notes on Beyblade X: why points, not spin time, decide a match, and how to build a 3v3 deck. | Notes |
 | **[freeworkshop-issue-assets](https://teddashh.github.io/freeworkshop-issue-assets/)** · [Source ↗](https://github.com/teddashh/freeworkshop-issue-assets) | Image storage for the GitHub issues that the 自由工坊 community bot files from Discord, because Discord attachment links expire. | Utility |
@@ -41,7 +42,7 @@ Each of these 22 repositories has its own bilingual page. The full directory liv
 
 # 專案
 
-這 22 個 repository 都有自己的中英雙語介紹頁。完整目錄在 **[teddashh.github.io](https://teddashh.github.io/?lang=zh-TW)**。
+這 23 個 repository 都有自己的中英雙語介紹頁。完整目錄在 **[teddashh.github.io](https://teddashh.github.io/?lang=zh-TW)**。
 
 | 專案 | 內容 | 狀態 |
 |---|---|---|
@@ -64,6 +65,7 @@ Each of these 22 repositories has its own bilingual page. The full directory liv
 | **[ai-security-scanner](https://ted-h-com.github.io/ai-security-scanner/?lang=zh-TW)** · [原始碼 ↗](https://github.com/TED-H-com/ai-security-scanner) | 桌面資安工作台，在固定版本的容器裡執行 25 種開放原始碼掃描工具，把證據整理成一份報告，涵蓋範圍與發現事項分開呈現。目前版本 v0.9.1，提供 Windows、macOS 與 Linux 安裝檔。 | 持續開發 |
 | **[Freedom VPN](https://ted-h-com.github.io/Freedom-VPN/)** · [原始碼 ↗](https://github.com/TED-H-com/Freedom-VPN) | 在自己的主機上經營會員制 VPN 的平台：連線由自架的 NetBird 協調，Freedom VPN 管理訂閱、裝置、用量與 Ubuntu 出口節點。v1.0.1 供自行架設，沒有對外營運的 Freedom VPN 服務。 | 早期階段 |
 | **[IDN Homograph Demo](https://ted-h-com.github.io/idn-homograph-example/?lang=zh-TW)** · [原始碼 ↗](https://github.com/TED-H-com/idn-homograph-example) | 一頁式的中英雙語資安意識示範：看看長得一模一樣的 Unicode 網域，怎麼冒充真的網站。 | 穩定 |
+| **[Line-Shop](https://teddashh.github.io/Line-Shop/?lang=zh-TW)** | 給 LINE 團購店家的自架商店範本。買家確認品項與配送資料後，店家在同一張 WooCommerce 訂單上核對收款、追蹤交付。 | 持續開發 |
 | **[重置 Therapy](https://ted-h-com.github.io/reset-therapy/?lang=zh-TW)** · [原始碼 ↗](https://github.com/TED-H-com/reset-therapy) | 中英雙語的抗倦怠小玩具：看著四個假的 AI 額度面板燒光，再讓黃金龍幫你重置。 | 小玩具 |
 | **[AI 教你打陀螺](https://ted-h-com.github.io/zhan-dou-tuo-luo/?lang=zh-TW)** · [原始碼 ↗](https://github.com/TED-H-com/zhan-dou-tuo-luo) | 戰鬥陀螺 Beyblade X 中文筆記：為什麼決定勝負的是分數而不是誰轉得最久，以及怎麼配 3v3 牌組。 | 筆記 |
 | **[freeworkshop-issue-assets](https://teddashh.github.io/freeworkshop-issue-assets/?lang=zh-TW)** · [原始碼 ↗](https://github.com/teddashh/freeworkshop-issue-assets) | 自由工坊社群機器人從 Discord 開 GitHub issue 時用的圖片倉庫，因為 Discord 附件連結會過期。 | 工具倉庫 |

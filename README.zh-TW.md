@@ -21,7 +21,7 @@
 <p align="center">
   <a href="https://ai-sister.com"><strong>前往 Ai-Sister Web ↗</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://teddashh.github.io/?lang=zh-TW"><strong>全部 22 個專案介紹頁 →</strong></a>
+  <a href="https://teddashh.github.io/?lang=zh-TW"><strong>全部 23 個專案介紹頁 →</strong></a>
   &nbsp;·&nbsp;
   <a href="https://teddashh.github.io/experience/?lang=zh-TW"><strong>經歷 →</strong></a>
   &nbsp;·&nbsp;
@@ -34,7 +34,7 @@
       <strong>20 年</strong><br><sub>企業 IT</sub>
     </td>
     <td width="33%" align="center">
-      <strong>22 個專案</strong><br><sub>中英雙語介紹頁</sub>
+      <strong>23 個專案</strong><br><sub>中英雙語介紹頁</sub>
     </td>
     <td width="33%" align="center">
       <strong>4 套 AI</strong><br><sub>Claude · GPT · Gemini · Grok</sub>
@@ -171,7 +171,7 @@
 <!-- projects:start -->
 <!-- Generated from hub.json in TED-H-com/ted-h-com.github.io by kit/render_profile.py. -->
 
-22 個原創公開專案，分成四組。點標題會打開該專案自己的中英雙語介紹頁，頁面裡也老實寫出目前的狀態。徽章都是即時的。
+這 23 個專案都有中英雙語介紹頁，列出目前進度與原始碼開放情形。
 
 <p><img src="./assets/profile-group-ai-tools-zh.svg" width="100%" alt="01 / AI 工具"></p>
 
@@ -414,6 +414,18 @@
       <a href="https://ted-h-com.github.io/idn-homograph-example/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://github.com/TED-H-com/idn-homograph-example">原始碼 ↗</a> · <a href="https://project-9ogsa.vercel.app">線上示範 ↗</a>
     </td>
   </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <strong><a href="https://teddashh.github.io/Line-Shop/?lang=zh-TW">Line-Shop</a></strong><br>
+      <img alt="持續開發" src="https://img.shields.io/badge/%E6%8C%81%E7%BA%8C%E9%96%8B%E7%99%BC-1A7F37?style=flat-square">
+    </td>
+    <td width="68%" valign="top">
+      給 LINE 團購店家的自架商店範本。買家確認品項與配送資料後，店家在同一張 WooCommerce 訂單上核對收款、追蹤交付。<br><br>
+      <code>Private source / 原始碼不公開</code><br><br>
+      <code>WordPress</code> <code>WooCommerce</code> <code>LINE</code><br><br>
+      <a href="https://teddashh.github.io/Line-Shop/?lang=zh-TW">專案介紹 ↗</a> · <a href="https://teddashh.github.io/Line-Shop/demo/">唯讀展示 ↗</a>
+    </td>
+  </tr>
 </table>
 
 <p><img src="./assets/profile-group-small-zh.svg" width="100%" alt="04 / 小作品與筆記"></p>
@@ -457,7 +469,7 @@
   </tr>
 </table>
 
-<p align="right"><a href="https://teddashh.github.io/?lang=zh-TW"><strong>全部 22 個專案介紹頁 →</strong></a></p>
+<p align="right"><a href="https://teddashh.github.io/?lang=zh-TW"><strong>全部 23 個專案介紹頁 →</strong></a></p>
 <!-- projects:end -->
 
 ---
